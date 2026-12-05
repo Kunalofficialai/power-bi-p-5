@@ -1,4 +1,12 @@
 # power-bi-p-5
+https://drive.google.com/drive/folders/1jcrjZlAH7a8GXtxz3vAdLdmECrYMbWMY?usp=sharing
+
+
+
+
+
+
+
 # Asian Paints Sales Analytics Dashboard
 
 An interactive **Power BI sales analytics report** built around the supplied Asian Paints `.pbix` file and CSV dataset bundle. The report is designed to explore sales performance across regions, products, dealers, customers, inventory, targets, and time.
