@@ -6,6 +6,9 @@ https://drive.google.com/drive/folders/1jcrjZlAH7a8GXtxz3vAdLdmECrYMbWMY?usp=sha
 https://github.com/Kunalofficialai/power-bi-p-5.git
 
 
+https://1drv.ms/u/c/533ded077070811e/IQAymSmui47cQI-p6_7aUlslAfxKKOu3JTR1q-j-0wt4ZHQ?e=EidwD0
+
+
 
 
 
